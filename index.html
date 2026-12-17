@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coffee Haus</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero__media" aria-hidden="true">
+        <video class="hero__video" autoplay muted loop playsinline preload="auto" poster="images/coffee-beans-hero.jpg">
+          <source src="videos/coffee-haus-hero.mp4" type="video/mp4">
+        </video>
+      </div>
+      <header class="site-header">
+        <div class="site-header__inner">
+          <a class="site-header__brand" href="#home" aria-label="Coffee Haus home">
+            <img src="images/coffee-haus-logo.png" alt="Coffee Haus">
+          </a>
+
+          <nav class="site-header__navigation" aria-label="Main navigation">
+            <a href="about.html">About</a>
+            <a href="menu.html">Menu</a>
+            <a href="contact.html">Contact</a>
+            <a href="order-merchandise.html">Shop</a>
+            <a class="site-header__order" href="order.html">Order Now</a>
+            <a class="site-header__cart" href="cart.html" aria-label="Shopping cart">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M2 3h2l2.2 11.1a2 2 0 0 0 2 1.6h9.5a2 2 0 0 0 1.9-1.4L22 7H5"></path>
+                <circle cx="9" cy="20" r="1"></circle>
+                <circle cx="18" cy="20" r="1"></circle>
+              </svg>
+            </a>
+            <a class="site-header__icon" href="search.html" aria-label="Search">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <circle cx="10.8" cy="10.8" r="6.3"></circle>
+                <path d="m15.5 15.5 5 5"></path>
+              </svg>
+            </a>
+            <a class="site-header__profile" href="account.html" aria-label="Account">
+              <img src="images/profile-icon.svg" alt="">
+            </a>
+          </nav>
+
+          <details class="site-header__mobile-menu">
+            <summary aria-label="Toggle navigation">
+              <span></span>
+              <span></span>
+              <span></span>
+            </summary>
+            <nav class="site-header__mobile-navigation" aria-label="Mobile navigation">
+              <a href="about.html">About</a>
+              <a href="menu.html">Menu</a>
+              <a href="contact.html">Contact</a>
+              <a href="order-merchandise.html">Shop</a>
+              <a href="cart.html">Cart</a>
+              <a href="search.html">Search</a>
+              <a href="account.html">Account</a>
+              <a href="order.html">Order Now</a>
+            </nav>
+          </details>
+        </div>
+      </header>
+
+      <div class="hero__content">
+        <h1>Sip. Savor. Schnitzel.</h1>
+        <a class="hero__order" href="order.html">Order Now</a>
+      </div>
+    </section>
+
+    <section class="story" id="about" aria-labelledby="story-title">
+      <div class="story__copy">
+        <div class="story__heading">
+          <h2 id="story-title">Unsere Geschichte</h2>
+          <span>(Our Story)</span>
+        </div>
+        <p class="story__body">Guten Tag! Coffee Haus began in a little corner of Berlin, where a neighborhood baker and a homesick traveler turned a borrowed espresso machine into a place for stories, strong coffee, and second chances. Today, every cup carries a taste of that first welcome—warm, bold, and made to bring people together.</p>
+        <a class="story__link" href="about.html">View Story</a>
+      </div>
+      <div class="story__image">
+        <img src="images/coffee-haus-story.jpg" alt="Outdoor tables beside a cozy coffee house">
+      </div>
+    </section>
+
+    <section class="favorites" id="menu" aria-labelledby="favorites-title">
+      <h2 class="favorites__heading" id="favorites-title">
+        Ja, das ist gut <span>(Favorites)</span>
+      </h2>
+
+      <div class="favorites__grid">
+        <article class="favorite-card">
+          <a class="favorite-card__link" href="product.html?item=cappuccino">
+            <div class="favorite-card__image">
+              <img src="images/cappuccino.jpg" alt="Cappuccino topped with latte art" loading="lazy">
+            </div>
+            <h3>Cappuccino</h3>
+            <p>A familiar, popular espresso drink</p>
+          </a>
+        </article>
+
+        <article class="favorite-card">
+          <a class="favorite-card__link" href="product.html?item=pretzel">
+            <div class="favorite-card__image">
+              <img src="images/buttered-brezel.jpg" alt="Golden buttered German pretzel" loading="lazy">
+            </div>
+            <h3>Buttered Brezel</h3>
+            <p>A classic German bakery snack</p>
+          </a>
+        </article>
+
+        <article class="favorite-card">
+          <a class="favorite-card__link" href="product.html?item=apfelkuchen">
+            <div class="favorite-card__image favorite-card__image--cake">
+              <img src="images/apfelkuchen.jpg" alt="Traditional German apple cake" loading="lazy">
+            </div>
+            <h3>Apfelkuchen</h3>
+            <p>An appealing everyday cake</p>
+          </a>
+        </article>
+
+        <article class="favorite-card">
+          <a class="favorite-card__link" href="product.html?item=schwarzwalder-kirschtorte">
+            <div class="favorite-card__image favorite-card__image--torte">
+              <img src="images/schwarzwalder-kirschtorte.jpg" alt="Black Forest cherry cake" loading="lazy">
+            </div>
+            <h3>Schwarzwälder Kirschtorte</h3>
+            <p>An iconic German dessert</p>
+          </a>
+        </article>
+
+        <article class="favorite-card">
+          <a class="favorite-card__link" href="product.html?item=bienenstich">
+            <div class="favorite-card__image">
+              <img src="images/bienenstich.jpg" alt="Bienenstich cake with almond topping" loading="lazy">
+            </div>
+            <h3>Bienenstich</h3>
+            <p>Creamy filling with a crisp honey-almond topping</p>
+          </a>
+        </article>
+
+        <article class="favorite-card">
+          <a class="favorite-card__link" href="product.html?item=apfelschorle">
+            <div class="favorite-card__image favorite-card__image--apfelschorle">
+              <img src="images/apfelschorle.jpg" alt="Refreshing apple spritzer" loading="lazy">
+            </div>
+            <h3>Apfelschorle</h3>
+            <p>A refreshing German favorite</p>
+          </a>
+        </article>
+
+        <article class="favorite-card">
+          <a class="favorite-card__link" href="product.html?item=belegte-broetchen">
+            <div class="favorite-card__image favorite-card__image--sandwich">
+              <img src="images/belegte-broetchen.jpg" alt="German open-faced bread rolls" loading="lazy">
+            </div>
+            <h3>Belegte Brötchen</h3>
+            <p>Easy to customize with cheese or cold cuts</p>
+          </a>
+        </article>
+
+        <article class="favorite-card">
+          <a class="favorite-card__link" href="product.html?item=latte-macchiato">
+            <div class="favorite-card__image favorite-card__image--latte">
+              <img src="images/latte-macchiato.jpg" alt="Latte macchiato served in a glass" loading="lazy">
+            </div>
+            <h3>Latte Macchiato</h3>
+            <p>A popular espresso drink with layers of milk and coffee</p>
+          </a>
+        </article>
+      </div>
+
+      <a class="favorites__view-menu" href="menu.html">View Menu</a>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="site-footer__inner">
+      <a class="site-footer__brand" href="#home" aria-label="Coffee Haus home">
+        <img src="images/coffee-haus-logo.png" alt="Coffee Haus">
+      </a>
+
+      <div class="site-footer__hours">
+        <h2>Hours:</h2>
+        <p>Mon - Fri:<br>7 AM - 6 PM<br>Sat:<br>8 AM - 6 PM<br>Sun:<br>8 AM - 4 PM</p>
+      </div>
+
+      <div class="site-footer__location">
+        <h2>Location:</h2>
+        <p>418 Main Street<br>Bethlehem, PA 18018</p>
+      </div>
+
+      <nav class="site-footer__navigation" aria-label="Footer navigation">
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="cart.html">Cart</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="js/cart.js"></script>
+</body>
+</html>
